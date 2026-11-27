@@ -150,6 +150,8 @@
     .tag-original { background:rgba(144,238,144,.15); border:2px solid rgba(144,238,144,.45); color:var(--lime); }
     .tag-cover { background:rgba(93,212,186,.15); border:2px solid rgba(93,212,186,.45); color:var(--bright-teal); }
 
+    .bandroom-embed { margin-bottom:3.5rem; border:3px solid rgba(93,212,186,.3); border-radius:16px; overflow:hidden; background:#1a1a3e; }
+    .bandroom-embed iframe { display:block; width:100%; height:470px; border:0; }
     .audio-list { display:grid; grid-template-columns:repeat(2,1fr); gap:.75rem; margin-bottom:3.5rem; }
     .audio-card { padding:.75rem 1rem; background:rgba(93,212,186,.08); border:3px solid rgba(93,212,186,.3); border-radius:16px; transition:border-color .2s, background .2s; }
     .audio-card:hover { border-color:var(--bright-teal); background:rgba(93,212,186,.13); }
@@ -499,77 +501,9 @@
     <div class="reveal">
 
       <div class="setlist-heading">Audio Recordings</div>
-      <div class="audio-list">
-        <div class="audio-card">
-          <div class="audio-header">
-            <div class="audio-title">Funky Bitch → 2001 → Funky Bitch</div>
-            <span class="audio-date">Aug 2025</span>
-            <span class="media-tag tag-cover">Cover</span>
-          </div>
-          <div class="audio-player" data-src="audio/funky-bitch.mp3">
-            <button class="player-btn" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M8 5v14l11-7z"/></svg></button>
-            <div class="player-progress">
-              <div class="player-bar-wrap"><div class="player-bar-fill"></div></div>
-              <span class="player-time">0:00 / –:––</span>
-            </div>
-          </div>
-        </div>
-        <div class="audio-card">
-          <div class="audio-header">
-            <div class="audio-title">Matt Destroys the World</div>
-            <span class="audio-date">Mar 2026</span>
-            <span class="media-tag tag-original">Original</span>
-          </div>
-          <div class="audio-player" data-src="audio/2026-03-20%2009%20Matt%20Destroys%20the%20World.mp3">
-            <button class="player-btn" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M8 5v14l11-7z"/></svg></button>
-            <div class="player-progress">
-              <div class="player-bar-wrap"><div class="player-bar-fill"></div></div>
-              <span class="player-time">0:00 / –:––</span>
-            </div>
-          </div>
-        </div>
-        <div class="audio-card">
-          <div class="audio-header">
-            <div class="audio-title">Cissy Strut</div>
-            <span class="audio-date">Oct 2025</span>
-            <span class="media-tag tag-cover">Cover</span>
-          </div>
-          <div class="audio-player" data-src="audio/cissy-strut.mp3">
-            <button class="player-btn" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M8 5v14l11-7z"/></svg></button>
-            <div class="player-progress">
-              <div class="player-bar-wrap"><div class="player-bar-fill"></div></div>
-              <span class="player-time">0:00 / –:––</span>
-            </div>
-          </div>
-        </div>
-        <div class="audio-card">
-          <div class="audio-header">
-            <div class="audio-title">Sneakin' Sally Thru the Alley</div>
-            <span class="audio-date">Apr 2026</span>
-            <span class="media-tag tag-cover">Cover</span>
-          </div>
-          <div class="audio-player" data-src="audio/2026-04-26%20Flightline%2011%20Sneakin%20Sally.mp3">
-            <button class="player-btn" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M8 5v14l11-7z"/></svg></button>
-            <div class="player-progress">
-              <div class="player-bar-wrap"><div class="player-bar-fill"></div></div>
-              <span class="player-time">0:00 / –:––</span>
-            </div>
-          </div>
-        </div>
-        <div class="audio-card">
-          <div class="audio-header">
-            <div class="audio-title">a little squishy</div>
-            <span class="audio-date">Mar 2026</span>
-            <span class="media-tag tag-original">Original</span>
-          </div>
-          <div class="audio-player" data-src="audio/2026-03-20%2004%20a%20little%20squishy.mp3">
-            <button class="player-btn" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M8 5v14l11-7z"/></svg></button>
-            <div class="player-progress">
-              <div class="player-bar-wrap"><div class="player-bar-fill"></div></div>
-              <span class="player-time">0:00 / –:––</span>
-            </div>
-          </div>
-        </div>
+      <!-- Band Room player: plays from the band's recordings and counts listens there (not shown here). -->
+      <div class="bandroom-embed">
+        <iframe src="https://script.google.com/macros/s/AKfycbysjfyw74RgVwApKZfZ9bnz8lxgoOn66okshjBVO3q713Un8ZolsPHH21yM1tJupV73WQ/exec?l=0f5c6ed91c0ef9a2&amp;embed=1" title="Midnight Snacks recordings" loading="lazy" allow="autoplay; fullscreen"></iframe>
       </div>
 
       <div class="setlist-heading" style="margin-top:2.5rem;">Live Videos</div>
