@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Midnight Snacks · Live recordings</title>
+<meta name="description" content="Live recordings by Midnight Snacks, shared with you by the band.">
+<meta property="og:title" content="Midnight Snacks · Live recordings">
+<meta property="og:description" content="Live recordings by Midnight Snacks, shared with you by the band.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d1225">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta name="robots" content="noindex">
+<style>
+  html, body { margin: 0; height: 100%; background: #0d1225; color: #edf0f6; font: 400 1rem/1.5 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  .msg { max-width: 34rem; margin: 18vh auto 0; padding: 0 20px; text-align: center; color: #c1cadb; }
+  .msg h1 { font-size: 1.6rem; color: #edf0f6; margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<!--
+  Share links from the Band Room look like midnightsnacksband.com/listen/?l=<16 letters and digits>.
+  This page shows the Band Room's public player for that link, so the address stays on the band's site.
+  APP is the Band Room web app's address (Apps Script). If the app is ever redeployed under a new
+  address, change it here.
+-->
+<script>
+  var APP = 'https://script.google.com/macros/s/AKfycbysjfyw74RgVwApKZfZ9bnz8lxgoOn66okshjBVO3q713Un8ZolsPHH21yM1tJupV73WQ/exec';
+  var code = new URLSearchParams(location.search).get('l') || '';
+  if (/^[a-f0-9]{16}$/.test(code)) {
+    var frame = document.createElement('iframe');
+    frame.src = APP + '?l=' + code;
+    frame.title = 'Midnight Snacks recordings';
+    frame.allow = 'autoplay; fullscreen; clipboard-write';
+    document.body.appendChild(frame);
+  } else {
+    document.body.innerHTML = '<div class="msg"><h1>This link isn’t complete</h1><p>Ask whoever sent it for a new one.</p></div>';
+  }
+</script>
+</body>
+</html>
